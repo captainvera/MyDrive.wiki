@@ -10,7 +10,7 @@ The users of the application can interact with each other through shared files.
 3. [Third Sprint]()
 
 ###Contributors:
-[João Vicente - 78470](https://github.com/jcvicente)  
+João Vicente - 78470 ([@jcvicente](https://github.com/jcvicente))  
 [Jorge Pessoa - 78839](https://github.com/jorge-pessoa)  
 [André Santos - 79676](https://github.com/ags-rnd)  
 [Miguel Vera - 78980](https://github.com/captainvera)  
