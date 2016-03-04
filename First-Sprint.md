@@ -1,12 +1,12 @@
 ##First Sprint
 
 **Members**:
-* [79676 Andre Santos](https://github.com/a-gs)
-* [78961 Pedro Ascensao](https://github.com/rafaascensao)
-* [78980 Miguel Vera](https://github.com/captainvera)
-* [78470 Joao Vicente](https://github.com/jcvicente)
-* [78910 Pedro Lopes](https://github.com/pedroallenrevez)
-* [78839 Jorge Pessoa](https://github.com/jorge-pessoa)
+* João Vicente - 78470 ([@jcvicente](https://github.com/jcvicente))  
+* Jorge Pessoa - 78839 ([@jorge-pessoa](https://github.com/jorge-pessoa))  
+* André Santos - 79676 ([@ags-rnd](https://github.com/ags-rnd))  
+* Miguel Vera - 78980 ([@captainvera](https://github.com/captainvera))  
+* Pedro Ascensão - 78961 ([@rafaascensao](https://github.com/rafaascencao))  
+* Pedro Lopes - 78910 ([@pedroallenrevez](https://github.com/pedroallenrevez))
 
 [UML diagram](https://github.com/tecnico-softeng/es16al_21-project/blob/master/info/myDrive.png)
 
