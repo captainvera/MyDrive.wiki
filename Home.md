@@ -5,7 +5,7 @@ The users of the application can interact with each other through shared files.
 [UML class diagram]() of the application domain.
 
 ##Project Management
-1. [First Sprint]()
+1. [First Sprint](https://github.com/tecnico-softeng/es16al_21-project/wiki/First-Sprint)
 2. [Second Sprint]()
 3. [Third Sprint]()
 
