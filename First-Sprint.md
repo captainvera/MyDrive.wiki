@@ -20,5 +20,5 @@
 - [ ] 4. [List files inside directory](https://github.com/tecnico-softeng/es16al_21-project/wiki/First-Sprint-4.-List-files-inside-directory)  
 - [ ] 5. [Importation and exportation in XML](https://github.com/tecnico-softeng/es16al_21-project/wiki/First-Sprint-5.-Importation-and-exportation-in-XML)
 - [ ] 6. [Implement Visitor pattern](https://github.com/tecnico-softeng/es16al_21-project/wiki/First-Sprint-6.-Implement-Visitor-Pattern)
-- [x] 7. Exceptions  
+- [x] 7. [Exceptions](https://github.com/tecnico-softeng/es16al_21-project/issues/4)  
 - [ ] 8. [Testing application Development](https://github.com/tecnico-softeng/es16al_21-project/issues/17) 
