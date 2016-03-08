@@ -14,10 +14,11 @@
 
 **Backlog**:
 
-1. [Create and remove plain files](https://github.com/tecnico-softeng/es16al_21-project/wiki/First-Sprint---1.-Create-and-remove-plain-files)  
-2. [Create and remove empty directories](https://github.com/tecnico-softeng/es16al_21-project/wiki/First-Sprint-2.-Create-and-remove-empty-directories)  
-3. [Print content of plain file](https://github.com/tecnico-softeng/es16al_21-project/wiki/First-Sprint-3.-Print-content-of-plain-file)  
-4. [List files inside directory](https://github.com/tecnico-softeng/es16al_21-project/wiki/First-Sprint-4.-List-files-inside-directory)  
-5. [Importation and exportation in XML](https://github.com/tecnico-softeng/es16al_21-project/wiki/First-Sprint-5.-Importation-and-exportation-in-XML)
-6. [Implement Visitor pattern](https://github.com/tecnico-softeng/es16al_21-project/wiki/First-Sprint-6.-Implement-Visitor-Pattern)  
-7. [Testing application Development](https://github.com/tecnico-softeng/es16al_21-project/issues/17) 
+[ ] 1. [Create and remove plain files](https://github.com/tecnico-softeng/es16al_21-project/wiki/First-Sprint---1.-Create-and-remove-plain-files)  
+[ ] 2. [Create and remove empty directories](https://github.com/tecnico-softeng/es16al_21-project/wiki/First-Sprint-2.-Create-and-remove-empty-directories)  
+[ ] 3. [Print content of plain file](https://github.com/tecnico-softeng/es16al_21-project/wiki/First-Sprint-3.-Print-content-of-plain-file)  
+[ ] 4. [List files inside directory](https://github.com/tecnico-softeng/es16al_21-project/wiki/First-Sprint-4.-List-files-inside-directory)  
+[ ] 5. [Importation and exportation in XML](https://github.com/tecnico-softeng/es16al_21-project/wiki/First-Sprint-5.-Importation-and-exportation-in-XML)
+[ ] 6. [Implement Visitor pattern](https://github.com/tecnico-softeng/es16al_21-project/wiki/First-Sprint-6.-Implement-Visitor-Pattern)
+[x] 7. Exceptions  
+[ ] 8. [Testing application Development](https://github.com/tecnico-softeng/es16al_21-project/issues/17) 
