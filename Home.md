@@ -17,6 +17,16 @@ Miguel Vera - 78980 ([@captainvera](https://github.com/captainvera))
 Pedro Ascensão - 78961 ([@rafaascensao](https://github.com/rafaascencao))  
 Pedro Lopes - 78910 ([@pedroallenrevez](https://github.com/pedroallenrevez))
 
-Days | Mon | Tue | Wed | Thu | Fri
----- | ----|-----|-----|-----|----
-78961 | 0 | 0 | 0 | 0 | 0
+##Work Hours
+###6 to 12 of March
+
+| Days | Mon | Tue | Wed | Thu | Fri | To Do | Done |
+|:----:|:---:|:---:|:---:|:---:|:---:|:-----:|:----:|
+| 78470 | 0 | 0 | 0 | 0 | 0 | | |
+| 78839 | 0 | 0 | 0 | 0 | 0 | | |
+| 78910 | 0 | 0 | 0 | 0 | 0 | | |
+| 78961 | 0 | 0 | 0 | 0 | 0 | [#2](https://github.com/tecnico-softeng/es16al_21-project/issues/2) [#3](https://github.com/tecnico-softeng/es16al_21-project/issues/3) | |
+| 78980 | 0 | 0 | 0 | 0 | 0 | | |
+| 79676 | 0 | 0 | 0 | 0 | 0 | | |
+
+
