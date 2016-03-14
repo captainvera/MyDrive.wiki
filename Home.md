@@ -22,7 +22,7 @@ Pedro Lopes - 78910 ([@pedroallenrevez](https://github.com/pedroallenrevez))
 
 | Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
 |:----:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:-----:|:----:|
-| 78470 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
+| 78470 | 0 | 0 | 1 | 2 | 0 | 2 | 15 | | |
 | 78839 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
 | 78910 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
 | 78961 | 0 | 1 | 1 | 0 | 0 | 9 | 4 | [#2](https://github.com/tecnico-softeng/es16al_21-project/issues/2) [#3](https://github.com/tecnico-softeng/es16al_21-project/issues/3) | |
