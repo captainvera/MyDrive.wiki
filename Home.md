@@ -18,7 +18,7 @@ Pedro Ascensão - 78961 ([@rafaascensao](https://github.com/rafaascencao))
 Pedro Lopes - 78910 ([@pedroallenrevez](https://github.com/pedroallenrevez))
 
 ##Work Hours
-###7 to 13 of March
+###7th to 13th of March
 
 | Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
 |:----:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:-----:|:----:|
