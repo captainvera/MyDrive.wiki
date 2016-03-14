@@ -14,10 +14,10 @@
 
 **Backlog**:
 
-- [ ] 1. [Create and remove plain files](https://github.com/tecnico-softeng/es16al_21-project/wiki/First-Sprint---1.-Create-and-remove-plain-files)
-- [ ] 2. [Create and remove empty directories](https://github.com/tecnico-softeng/es16al_21-project/wiki/First-Sprint-2.-Create-and-remove-empty-directories)  
-- [ ] 3. [Print content of plain file](https://github.com/tecnico-softeng/es16al_21-project/wiki/First-Sprint-3.-Print-content-of-plain-file)  
-- [ ] 4. [List files inside directory](https://github.com/tecnico-softeng/es16al_21-project/wiki/First-Sprint-4.-List-files-inside-directory)  
-- [ ] 5. [Importation and exportation in XML](https://github.com/tecnico-softeng/es16al_21-project/wiki/First-Sprint-5.-Importation-and-exportation-in-XML)
+- [x] 1. [Create and remove plain files](https://github.com/tecnico-softeng/es16al_21-project/wiki/First-Sprint---1.-Create-and-remove-plain-files)
+- [x] 2. [Create and remove empty directories](https://github.com/tecnico-softeng/es16al_21-project/wiki/First-Sprint-2.-Create-and-remove-empty-directories)  
+- [x] 3. [Print content of plain file](https://github.com/tecnico-softeng/es16al_21-project/wiki/First-Sprint-3.-Print-content-of-plain-file)  
+- [x] 4. [List files inside directory](https://github.com/tecnico-softeng/es16al_21-project/wiki/First-Sprint-4.-List-files-inside-directory)  
+- [x] 5. [Importation and exportation in XML](https://github.com/tecnico-softeng/es16al_21-project/wiki/First-Sprint-5.-Importation-and-exportation-in-XML)
 - [x] 6. [Exceptions](https://github.com/tecnico-softeng/es16al_21-project/issues/4)
 - [x] 7. [DML Especification](https://github.com/tecnico-softeng/es16al_21-project/issues/1)  
