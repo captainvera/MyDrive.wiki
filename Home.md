@@ -47,4 +47,4 @@ Pedro Lopes - 78910 ([@pedroallenrevez](https://github.com/pedroallenrevez))
 | 78910 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | |
 | 78961 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | |
 | 78980 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | |
-| 79676 | 2 | 0 | 0 | 0 | 0 | 0 | 0  | [#20](https://github.com/tecnico-softeng/es16al_21-project/issues/20) | [#22](https://github.com/tecnico-softeng/es16al_21-project/issues/22)
+| 79676 | 2 | 5 | 0 | 0 | 0 | 0 | 0  | | [#20](https://github.com/tecnico-softeng/es16al_21-project/issues/20) [#22](https://github.com/tecnico-softeng/es16al_21-project/issues/22)
