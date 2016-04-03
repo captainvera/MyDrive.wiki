@@ -1,6 +1,6 @@
 ##Second Sprint
 
-**Members**:
+####**Members**:
 * João Vicente - 78470 ([@jcvicente](https://github.com/jcvicente))  
 * Jorge Pessoa - 78839 ([@jorge-pessoa](https://github.com/jorge-pessoa))  
 * André Santos - 79676 ([@ags-rnd](https://github.com/ags-rnd))  
@@ -12,4 +12,20 @@
 
 [UML diagram](https://github.com/tecnico-softeng/es16al_21-project/blob/master/info/myDrive.png)
 
-**Backlog**:
+####**Backlog**:
+#####Business Rules:
+- [ ] Login Operation
+- [ ] [Permissions](https://github.com/tecnico-softeng/es16al_21-project/issues/23)
+- [X] [File path size verification](https://github.com/tecnico-softeng/es16al_21-project/issues/24)
+- [X] [Username size verification](https://github.com/tecnico-softeng/es16al_21-project/issues/25)
+
+#####Services and respective unit tests:
+- [ ] [Login User](https://github.com/tecnico-softeng/es16al_21-project/issues/35)
+- [ ] [Change Directory](https://github.com/tecnico-softeng/es16al_21-project/issues/46)
+- [ ] [List Directory](https://github.com/tecnico-softeng/es16al_21-project/issues/38)
+- [ ] [Create File](https://github.com/tecnico-softeng/es16al_21-project/issues/40)
+- [ ] [Read File](https://github.com/tecnico-softeng/es16al_21-project/issues/42)
+- [ ] [Delete File](https://github.com/tecnico-softeng/es16al_21-project/issues/44)
+- [ ] [Write File](https://github.com/tecnico-softeng/es16al_21-project/issues/37)
+
+
