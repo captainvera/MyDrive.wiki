@@ -59,4 +59,4 @@ Pedro Lopes - 78910 ([@pedroallenrevez](https://github.com/pedroallenrevez))
 | 78980 | 5 | 8 | 0 | 0 | 0 | 0 | 0  |[#26](https://github.com/tecnico-softeng/es16al_21-project/issues/26) [#49](https://github.com/tecnico-softeng/es16al_21-project/issues/49) [#27](https://github.com/tecnico-softeng/es16al_21-project/issues/27)|[#26](https://github.com/tecnico-softeng/es16al_21-project/issues/26) [#49](https://github.com/tecnico-softeng/es16al_21-project/issues/49)
 | 79676 | 3 | 0 | 0 | 0 | 0 | 6 | 2  |[#31](https://github.com/tecnico-softeng/es16al_21-project/issues/31) [#42](https://github.com/tecnico-softeng/es16al_21-project/issues/42) [#43](https://github.com/tecnico-softeng/es16al_21-project/issues/43) | [#23](https://github.com/tecnico-softeng/es16al_21-project/issues/23) [#24](https://github.com/tecnico-softeng/es16al_21-project/issues/24) [#25](https://github.com/tecnico-softeng/es16al_21-project/issues/25)
 
-[] #23
+- [ ] #23
