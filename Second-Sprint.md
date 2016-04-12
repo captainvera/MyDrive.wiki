@@ -28,4 +28,11 @@
 - [ ] [Delete File](https://github.com/tecnico-softeng/es16al_21-project/issues/44)
 - [ ] [Write File](https://github.com/tecnico-softeng/es16al_21-project/issues/37)
 
+#####File operation support for Link's specific behaviour:
+- [ ] [List Link](https://github.com/tecnico-softeng/es16al_21-project/issues/63)
+- [ ] [Change Directory to Link](https://github.com/tecnico-softeng/es16al_21-project/issues/62)
+- [ ] [Links mustn't be written](https://github.com/tecnico-softeng/es16al_21-project/issues/61)
+- [ ] [Executing Links](https://github.com/tecnico-softeng/es16al_21-project/issues/60)
+- [ ] [Writing Links](https://github.com/tecnico-softeng/es16al_21-project/issues/59)
+- [ ] [Reading Links](https://github.com/tecnico-softeng/es16al_21-project/issues/58)
 
