@@ -88,3 +88,6 @@ In this week there was tests and some other projects with more priority, so no o
 | 78961 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | [#30](https://github.com/tecnico-softeng/es16al_21-project/issues/30) [#40](https://github.com/tecnico-softeng/es16al_21-project/issues/40) [#41](https://github.com/tecnico-softeng/es16al_21-project/issues/41)| |
 | 78980 | 5 | 8 | 7 | 3 | 1 | 2 | 0  | | |
 | 79676 | 3 | 0 | 0 | 0 | 0 | 6 | 2  |[#31](https://github.com/tecnico-softeng/es16al_21-project/issues/31) [#42](https://github.com/tecnico-softeng/es16al_21-project/issues/42) [#43](https://github.com/tecnico-softeng/es16al_21-project/issues/43) |
+
+##Analysis
+The analysis is only done after the deliver date
