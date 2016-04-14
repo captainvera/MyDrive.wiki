@@ -21,7 +21,7 @@ Pedro Lopes - 78910 ([@pedroallenrevez](https://github.com/pedroallenrevez))
 
 <table>
   <tr valign="top">
-    <td width="33%">João Vicente - 78470<br><a href="https://vida.io/gists/FLFFovRPbu2t5QwQC"><img width="133" src="https://avatars3.githubusercontent.com/u/14838528?v=3&s=400"></a></td>
+    <td width>João Vicente - 78470<br><a href="https://github.com/jcvicente"><img width="133" src="https://avatars3.githubusercontent.com/u/14838528?v=3&s=400"></a></td>
     <td>US States with Dropdown Selector<br><a href="https://vida.io/gists/vfP7KiHLfDbnDWBsX"><img width="133" src="https://vida-production.s3.amazonaws.com/thumbnails/mCo5Pi7nCu63qmrbp"></a></td>
     <td>World<br><a href="https://vida.io/gists/TWNbJrHvRcR3DeAZq"><img width="133" src="https://vida-production.s3.amazonaws.com/thumbnails/fjuXHEcEwEh55dopa"></a></td>
   </tr>
