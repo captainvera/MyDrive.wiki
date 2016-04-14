@@ -36,3 +36,34 @@
 - [ ] [Writing Links](https://github.com/tecnico-softeng/es16al_21-project/issues/59)
 - [ ] [Reading Links](https://github.com/tecnico-softeng/es16al_21-project/issues/58)
 
+##Work Hours
+
+###14th to 20th of March
+| Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
+|:----:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:-----:|:----:|
+| 78470 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | |
+| 78839 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | |
+| 78910 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | |
+| 78961 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | |
+| 78980 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | |
+| 79676 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | [#20](https://github.com/tecnico-softeng/es16al_21-project/issues/20) [#22](https://github.com/tecnico-softeng/es16al_21-project/issues/22) |
+
+###21th to 28th of March
+| Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
+|:----:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:-----:|:----:|
+| 78470 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | |
+| 78839 | 0 | 0 | 0 | 0 | 0 | 0 | 1  | | [#26](https://github.com/tecnico-softeng/es16al_21-project/issues/26)
+| 78910 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | |
+| 78961 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | |
+| 78980 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | |
+| 79676 | 2 | 5 | 0 | 0 | 0 | 0 | 0  | | [#20](https://github.com/tecnico-softeng/es16al_21-project/issues/20) [#22](https://github.com/tecnico-softeng/es16al_21-project/issues/22)
+
+###29th of March to 6th of April
+| Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
+|:----:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:-----:|:----:|
+| 78470 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | |
+| 78839 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | |
+| 78910 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | [#48](https://github.com/tecnico-softeng/es16al_21-project/issues/48) [#37](https://github.com/tecnico-softeng/es16al_21-project/issues/37) [#37](https://github.com/tecnico-softeng/es16al_21-project/issues/36https://github.com/tecnico-softeng/es16al_21-project/issues/36) [#33](https://github.com/tecnico-softeng/es16al_21-project/issues/33)| [#48](https://github.com/tecnico-softeng/es16al_21-project/issues/48) |
+| 78961 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | [#30](https://github.com/tecnico-softeng/es16al_21-project/issues/30) [#40](https://github.com/tecnico-softeng/es16al_21-project/issues/40) [#41](https://github.com/tecnico-softeng/es16al_21-project/issues/41)| |
+| 78980 | 5 | 8 | 7 | 3 | 1 | 2 | 0  |[#26](https://github.com/tecnico-softeng/es16al_21-project/issues/26) [#49](https://github.com/tecnico-softeng/es16al_21-project/issues/49) [#27](https://github.com/tecnico-softeng/es16al_21-project/issues/27) [#34](https://github.com/tecnico-softeng/es16al_21-project/issues/34) [#35](https://github.com/tecnico-softeng/es16al_21-project/issues/35)|[#26](https://github.com/tecnico-softeng/es16al_21-project/issues/26) [#49](https://github.com/tecnico-softeng/es16al_21-project/issues/49) [#27](https://github.com/tecnico-softeng/es16al_21-project/issues/27) [#34](https://github.com/tecnico-softeng/es16al_21-project/issues/34) [#35](https://github.com/tecnico-softeng/es16al_21-project/issues/35) 
+| 79676 | 3 | 0 | 0 | 0 | 0 | 6 | 2  |[#31](https://github.com/tecnico-softeng/es16al_21-project/issues/31) [#42](https://github.com/tecnico-softeng/es16al_21-project/issues/42) [#43](https://github.com/tecnico-softeng/es16al_21-project/issues/43) | [#23](https://github.com/tecnico-softeng/es16al_21-project/issues/23) [#24](https://github.com/tecnico-softeng/es16al_21-project/issues/24) [#25](https://github.com/tecnico-softeng/es16al_21-project/issues/25)
