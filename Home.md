@@ -12,8 +12,8 @@ The users of the application can interact with each other through shared files.
 ###Contributors:
 <table>
   <tr>
-    <td>João Vicente - 78470<br><a href="https://github.com/jcvicente"><img width="133" src="https://avatars3.githubusercontent.com/u/14838528?v=3&s=400"></a></td>
-    <td>Jorge Pessoa - 78839<br><a href="https://github.com/jorge-pessoa"><img width="133" src="https://avatars2.githubusercontent.com/u/17311961?v=3&s=400"></a></td>
+    <td>João Vicente - 78470<br><a href="https://github.com/jcvicente"><img width="150" src="https://avatars3.githubusercontent.com/u/14838528?v=3&s=400"></a></td>
+    <td>Jorge Pessoa - 78839<br><a href="https://github.com/jorge-pessoa"><img width="150" src="https://avatars2.githubusercontent.com/u/17311961?v=3&s=400"></a></td>
     <td text-align:center>André Santos - 79676<br><a href="https://github.com/ags-rnd"><img width="133" src="https://avatars1.githubusercontent.com/u/17305792?v=3&s=400"></a></td>
   </tr>
   <tr>
