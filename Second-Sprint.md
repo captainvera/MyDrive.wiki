@@ -47,6 +47,7 @@
 | 78961 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | |
 | 78980 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | |
 | 79676 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | [#20](https://github.com/tecnico-softeng/es16al_21-project/issues/20) [#22](https://github.com/tecnico-softeng/es16al_21-project/issues/22) |
+In this week there was tests and some other projects with more priority, so no one worked in the project.
 
 ###21th to 27th of March
 | Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
