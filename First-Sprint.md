@@ -34,3 +34,11 @@
 | 78961 | 0 | 1 | 1 | 2 | 0 | 6 | 16 | |[#2](https://github.com/tecnico-softeng/es16al_21-project/issues/2) [#3](https://github.com/tecnico-softeng/es16al_21-project/issues/3) |
 | 78980 | 0 | 0 | 0 | 1 | 1 | 4 | 15 | | [#17](https://github.com/tecnico-softeng/es16al_21-project/issues/17) [#18](https://github.com/tecnico-softeng/es16al_21-project/issues/18) |
 | 79676 | 0 | 0 | 0 | 0 | 0 | 7 | 16 | |[#4](https://github.com/tecnico-softeng/es16al_21-project/issues/4) [#8](https://github.com/tecnico-softeng/es16al_21-project/issues/8) [#12](https://github.com/tecnico-softeng/es16al_21-project/issues/12) [#14](https://github.com/tecnico-softeng/es16al_21-project/issues/14) [#16](https://github.com/tecnico-softeng/es16al_21-project/issues/16)|  
+
+##Analysis
+
+1. The student 78980 (Miguel Vera) couldn't do any work in this week. He was in Munich participating in the Athenas.
+2. The first sprint was almost completely implemented. The implementation was missing some business rules:
+  * It was possible to remove users using fenix framework methods;
+  * Didn't exist a RootUser class;
+  * It was possible to create files with names that shouldn't be allowed; 
