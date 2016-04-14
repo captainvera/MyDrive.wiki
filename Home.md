@@ -21,14 +21,14 @@ Pedro Lopes - 78910 ([@pedroallenrevez](https://github.com/pedroallenrevez))
 
 <table>
   <tr valign="top" border="0">
-    <td>João Vicente - 78470<br><a href="https://github.com/jcvicente"><img width="133" src="https://avatars3.githubusercontent.com/u/14838528?v=3&s=400"></a></td>
-    <td>Jorge Pessoa - 78839<br><a href="https://github.com/jorge-pessoa"><img width="133" src="https://avatars2.githubusercontent.com/u/17311961?v=3&s=400"></a></td>
-    <td>André Santos - 79676<br><a href="https://github.com/ags-rnd"><img width="133" src="https://avatars1.githubusercontent.com/u/17305792?v=3&s=400"></a></td>
+    <td text-align:center>João Vicente - 78470<br><a href="https://github.com/jcvicente"><img width="133" src="https://avatars3.githubusercontent.com/u/14838528?v=3&s=400"></a></td>
+    <td text-align:center>Jorge Pessoa - 78839<br><a href="https://github.com/jorge-pessoa"><img width="133" src="https://avatars2.githubusercontent.com/u/17311961?v=3&s=400"></a></td>
+    <td text-align:center>André Santos - 79676<br><a href="https://github.com/ags-rnd"><img width="133" src="https://avatars1.githubusercontent.com/u/17305792?v=3&s=400"></a></td>
   </tr>
   <tr valign="top">
-    <td>Miguel Vera - 78980<br><a href="https://github.com/captainvera"><img width="133" src="https://avatars1.githubusercontent.com/u/5597178?v=3&s=400"></a></td>
-    <td>Pedro Ascensão - 78961<br><a href="https://github.com/rafaascensao"><img width="133" src="https://avatars0.githubusercontent.com/u/17235468?v=3&s=460"></a></td>
-    <td>Pedro Lopes - 79676<br><a href="https://github.com/pedroallenrevez"><img width="133" src="https://avatars1.githubusercontent.com/u/15174747?v=3&s=400"></a></td>
+    <td text-align:center>Miguel Vera - 78980<br><a href="https://github.com/captainvera"><img width="133" src="https://avatars1.githubusercontent.com/u/5597178?v=3&s=400"></a></td>
+    <td text-align:center>Pedro Ascensão - 78961<br><a href="https://github.com/rafaascensao"><img width="133" src="https://avatars0.githubusercontent.com/u/17235468?v=3&s=460"></a></td>
+    <td text-align:center>Pedro Lopes - 79676<br><a href="https://github.com/pedroallenrevez"><img width="133" src="https://avatars1.githubusercontent.com/u/15174747?v=3&s=400"></a></td>
   </tr>
 </table>
 
