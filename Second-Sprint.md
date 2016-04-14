@@ -53,7 +53,7 @@ In this week there was tests and some other projects with more priority, so no o
 | Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
 |:----:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:-----:|:----:|
 | 78470 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | |
-| 78839 | 0 | 0 | 0 | 0 | 0 | 0 | 1  | | [#26](https://github.com/tecnico-softeng/es16al_21-project/issues/26)
+| 78839 | 0 | 0 | 0 | 0 | 0 | 0 | 1  | |
 | 78910 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | |
 | 78961 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | |
 | 78980 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | |
