@@ -68,7 +68,8 @@ In this week there was tests and some other projects with more priority, so no o
 | 78961 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | [#30](https://github.com/tecnico-softeng/es16al_21-project/issues/30) [#40](https://github.com/tecnico-softeng/es16al_21-project/issues/40) [#41](https://github.com/tecnico-softeng/es16al_21-project/issues/41)| |
 | 78980 | 5 | 8 | 7 | 3 | 1 | 2 | 0  | |[#26](https://github.com/tecnico-softeng/es16al_21-project/issues/26) [#49](https://github.com/tecnico-softeng/es16al_21-project/issues/49) [#27](https://github.com/tecnico-softeng/es16al_21-project/issues/27) [#34](https://github.com/tecnico-softeng/es16al_21-project/issues/34) [#35](https://github.com/tecnico-softeng/es16al_21-project/issues/35) 
 | 79676 | 3 | 0 | 0 | 0 | 0 | 6 | 2  |[#31](https://github.com/tecnico-softeng/es16al_21-project/issues/31) [#42](https://github.com/tecnico-softeng/es16al_21-project/issues/42) [#43](https://github.com/tecnico-softeng/es16al_21-project/issues/43) | [#23](https://github.com/tecnico-softeng/es16al_21-project/issues/23) [#24](https://github.com/tecnico-softeng/es16al_21-project/issues/24) [#25](https://github.com/tecnico-softeng/es16al_21-project/issues/25)
-
+In this week, like the past one, there were some tests and other projects, so almost anybody implemented anything in the project. Nonetheless, the student 79676 André Santos fixed a bug in the remove files recursively, and tried to implement the builder pattern in the project. Later, we found out that this pattern didn't add anything useful to our project, so we remove this functionality.
+  
 ###4th of April to 10th of April
 | Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
 |:----:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:-----:|:----:|
