@@ -77,7 +77,7 @@ In this week the group had a meeting where we divided the services that needed t
 | 78470 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | |
 | 78839 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | |
 | 78910 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | [#37](https://github.com/tecnico-softeng/es16al_21-project/issues/37) [#36](https://github.com/tecnico-softeng/es16al_21-project/issues/36) [#33](https://github.com/tecnico-softeng/es16al_21-project/issues/33)|  |
-| 78961 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | [#30](https://github.com/tecnico-softeng/es16al_21-project/issues/30) [#40](https://github.com/tecnico-softeng/es16al_21-project/issues/40) [#41](https://github.com/tecnico-softeng/es16al_21-project/issues/41)| |
+| 78961 | 2 | 1 | 0 | 0 | 0 | 2 | 2  | [#30](https://github.com/tecnico-softeng/es16al_21-project/issues/30) [#40](https://github.com/tecnico-softeng/es16al_21-project/issues/40) [#41](https://github.com/tecnico-softeng/es16al_21-project/issues/41)| |
 | 78980 | 5 | 8 | 7 | 3 | 1 | 2 | 0  | | |
 | 79676 | 3 | 0 | 0 | 0 | 0 | 6 | 2  |[#31](https://github.com/tecnico-softeng/es16al_21-project/issues/31) [#42](https://github.com/tecnico-softeng/es16al_21-project/issues/42) [#43](https://github.com/tecnico-softeng/es16al_21-project/issues/43) |
 This week was quite busy, because of two tests, although we could manage to get some work done.
