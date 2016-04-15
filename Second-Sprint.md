@@ -14,7 +14,7 @@
 
 ####**Backlog**:
 #####Business Rules:
-- [X] [Login Operation](https://github.com/tecnico-softeng/es16al_21-project/issues/35)
+- [X] [Login Operation](https://github.com/tecnico-softeng/es16al_21-project/issues/26)
 - [X] [Permissions](https://github.com/tecnico-softeng/es16al_21-project/issues/23)
 - [X] [File path size verification](https://github.com/tecnico-softeng/es16al_21-project/issues/24)
 - [X] [Username size verification](https://github.com/tecnico-softeng/es16al_21-project/issues/25)
