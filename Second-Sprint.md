@@ -47,7 +47,7 @@
 | 78961 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | |
 | 78980 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | |
 | 79676 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | [#20](https://github.com/tecnico-softeng/es16al_21-project/issues/20) [#22](https://github.com/tecnico-softeng/es16al_21-project/issues/22) |
-In this week there was tests and some other projects with more priority, so no one worked in the project.
+In this week there were tests and some projects do be done, so no one worked in the project.
 
 ###21th to 27th of March
 | Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
@@ -58,7 +58,7 @@ In this week there was tests and some other projects with more priority, so no o
 | 78961 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | |
 | 78980 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | |
 | 79676 | 2 | 5 | 0 | 0 | 0 | 0 | 0  | | [#20](https://github.com/tecnico-softeng/es16al_21-project/issues/20) [#22](https://github.com/tecnico-softeng/es16al_21-project/issues/22)
-In this week, like the past one, there were some tests and other projects, so almost anybody implemented anything in the project. Nonetheless, the student 79676 André Santos fixed a bug in the remove files recursively, and tried to implement the builder pattern in the project. Later, we found out that this pattern didn't add anything useful to our project, so we remove this functionality.
+In this week, like the past one, there were some tests and other projects, so almost anybody implemented anything in the project. Nonetheless, the student [André Santos](https://github.com/ags-rnd) fixed a [bug](https://github.com/tecnico-softeng/es16al_21-project/issues/22) in the remove files recursively, and tried to implement the builder pattern in the project.
 
 ###28th of March to 3th of April
 | Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
@@ -80,6 +80,8 @@ In this week the group had a meeting where we divided the services that needed t
 | 78961 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | [#30](https://github.com/tecnico-softeng/es16al_21-project/issues/30) [#40](https://github.com/tecnico-softeng/es16al_21-project/issues/40) [#41](https://github.com/tecnico-softeng/es16al_21-project/issues/41)| |
 | 78980 | 5 | 8 | 7 | 3 | 1 | 2 | 0  | | |
 | 79676 | 3 | 0 | 0 | 0 | 0 | 6 | 2  |[#31](https://github.com/tecnico-softeng/es16al_21-project/issues/31) [#42](https://github.com/tecnico-softeng/es16al_21-project/issues/42) [#43](https://github.com/tecnico-softeng/es16al_21-project/issues/43) |
+This week was quite busy, because of two tests, although we could manage to get some work done.
+<<<<<<<<<<<< TODO VERA >>>>>>>>>>>>>>>>>
 
 ###11th of April to 17th of April
 | Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
