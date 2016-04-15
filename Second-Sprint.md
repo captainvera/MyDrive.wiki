@@ -39,7 +39,6 @@
 ##Work Hours
 
 ###14th to 20th of March
-|      |:          HORAS PREVISTAS              :|       |      |
 | Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
 |:----:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:-----:|:----:|
 | 78470 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | |
