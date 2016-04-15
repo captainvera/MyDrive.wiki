@@ -89,9 +89,11 @@ This week was quite busy, because of two tests, although we could manage to get 
 | 78470 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | |
 | 78839 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | |
 | 78910 | 0 | 0 | 0 | 0 | 0 | 0 | |[#37](https://github.com/tecnico-softeng/es16al_21-project/issues/37) [#36](https://github.com/tecnico-softeng/es16al_21-project/issues/36) [#33](https://github.com/tecnico-softeng/es16al_21-project/issues/33)|  |
-| 78961 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | | [#30](https://github.com/tecnico-softeng/es16al_21-project/issues/30) [#40](https://github.com/tecnico-softeng/es16al_21-project/issues/40) [#41](https://github.com/tecnico-softeng/es16al_21-project/issues/41) |
-| 78980 | 5 | 8 | 7 | 3 | 1 | 2 | 0  | | |
-| 79676 | 3 | 9 | 14 | 9 | 5 | 6 | 2  |  |[#31](https://github.com/tecnico-softeng/es16al_21-project/issues/31) [#42](https://github.com/tecnico-softeng/es16al_21-project/issues/42) [#43](https://github.com/tecnico-softeng/es16al_21-project/issues/43) [#52](https://github.com/tecnico-softeng/es16al_21-project/issues/52) [#64](https://github.com/tecnico-softeng/es16al_21-project/issues/64)
+| 78961 | 3 | 7 | 10 | 5 | 3 | 0 | 0  | | [#30](https://github.com/tecnico-softeng/es16al_21-project/issues/30) [#40](https://github.com/tecnico-softeng/es16al_21-project/issues/40) [#41](https://github.com/tecnico-softeng/es16al_21-project/issues/41) |
+| 78980 | 5 | 8 | 7 | 3 | 1 | 0 | 0  | | |
+| 79676 | 3 | 9 | 14 | 9 | 5 | 0 | 0  |  |[#31](https://github.com/tecnico-softeng/es16al_21-project/issues/31) [#42](https://github.com/tecnico-softeng/es16al_21-project/issues/42) [#43](https://github.com/tecnico-softeng/es16al_21-project/issues/43) [#52](https://github.com/tecnico-softeng/es16al_21-project/issues/52) [#64](https://github.com/tecnico-softeng/es16al_21-project/issues/64)
 
+This week was the last week to finish the Second Sprit. We all made a effort to finish eveyrythng in time, which lead to work more hours than expected.
+In total we made 82 tests which cover 64% of the domain and 100% of the services. We think that every important method in the package domain is tested, and what isn't tested is not really important to this deliver. 
 ##Analysis
 The analysis is only done after the deliver date
