@@ -91,7 +91,7 @@ This week was quite busy, because of two tests, although we could manage to get 
 | 78910 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | [#37](https://github.com/tecnico-softeng/es16al_21-project/issues/37) [#36](https://github.com/tecnico-softeng/es16al_21-project/issues/36) [#33](https://github.com/tecnico-softeng/es16al_21-project/issues/33)|  |
 | 78961 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | [#30](https://github.com/tecnico-softeng/es16al_21-project/issues/30) [#40](https://github.com/tecnico-softeng/es16al_21-project/issues/40) [#41](https://github.com/tecnico-softeng/es16al_21-project/issues/41)| |
 | 78980 | 5 | 8 | 7 | 3 | 1 | 2 | 0  | | |
-| 79676 | 3 | 0 | 14 | 9 | 5 | 6 | 2  |  |[#31](https://github.com/tecnico-softeng/es16al_21-project/issues/31) [#42](https://github.com/tecnico-softeng/es16al_21-project/issues/42) [#43](https://github.com/tecnico-softeng/es16al_21-project/issues/43) [#52](https://github.com/tecnico-softeng/es16al_21-project/issues/52) [#64](https://github.com/tecnico-softeng/es16al_21-project/issues/64)
+| 79676 | 3 | 9 | 14 | 9 | 5 | 6 | 2  |  |[#31](https://github.com/tecnico-softeng/es16al_21-project/issues/31) [#42](https://github.com/tecnico-softeng/es16al_21-project/issues/42) [#43](https://github.com/tecnico-softeng/es16al_21-project/issues/43) [#52](https://github.com/tecnico-softeng/es16al_21-project/issues/52) [#64](https://github.com/tecnico-softeng/es16al_21-project/issues/64)
 
 ##Analysis
 The analysis is only done after the deliver date
