@@ -48,29 +48,29 @@
 | 78980 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | |
 | 79676 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | [#20](https://github.com/tecnico-softeng/es16al_21-project/issues/20) [#22](https://github.com/tecnico-softeng/es16al_21-project/issues/22) |
 In this week there were tests and some projects do be done, so almost no one worked in the project.
-Some work was done on issue [#26](https://github.com/tecnico-softeng/es16al_21-project/issues/26) 
+Some work was done on issue [#26](https://github.com/tecnico-softeng/es16al_21-project/issues/26) but as explained it wasn't finished.
 ###21th to 27th of March
 | Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
 |:----:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:-----:|:----:|
 | 78470 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | |
-| 78839 | 0 | 0 | 0 | 0 | 0 | 0 | 1  | [#26](https://github.com/tecnico-softeng/es16al_21-project/issues/26) |
+| 78839 | 1 | 1 | 0 | 0 | 0 | 0 | 1  | [#26](https://github.com/tecnico-softeng/es16al_21-project/issues/26) |
 | 78910 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | |
 | 78961 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | |
 | 78980 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | |
 | 79676 | 2 | 5 | 0 | 0 | 0 | 0 | 0  | | [#20](https://github.com/tecnico-softeng/es16al_21-project/issues/20) [#22](https://github.com/tecnico-softeng/es16al_21-project/issues/22)
 In this week, like the past one, there were some tests and other projects, so almost anybody implemented anything in the project. Nonetheless, the student [André Santos](https://github.com/ags-rnd) fixed a [bug](https://github.com/tecnico-softeng/es16al_21-project/issues/22) in the remove files recursively, and tried to implement the builder pattern in the project.
-Some more work was done on issue [#26](https://github.com/tecnico-softeng/es16al_21-project/issues/26) but it's responsability shifted from [Jorge Pessoa](https://github.com/jorge-pessoa) to [Miguel Vera](https://github.com/captainvera)
+Some more work was done on issue [#26](https://github.com/tecnico-softeng/es16al_21-project/issues/26) in the beggining of the week, but it's responsability shifted from [Jorge Pessoa](https://github.com/jorge-pessoa) to [Miguel Vera](https://github.com/captainvera)
 
 ###28th of March to 3th of April
 | Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
 |:----:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:-----:|:----:|
 | 78470 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | |
-| 78839 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | |
+| 78839 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | [#38](https://github.com/tecnico-softeng/es16al_21-project/issues/38) [#29](https://github.com/tecnico-softeng/es16al_21-project/issues/29) |
 | 78910 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | [#37](https://github.com/tecnico-softeng/es16al_21-project/issues/37) [#37](https://github.com/tecnico-softeng/es16al_21-project/issues/36https://github.com/tecnico-softeng/es16al_21-project/issues/36) [#33](https://github.com/tecnico-softeng/es16al_21-project/issues/33)| [#48](https://github.com/tecnico-softeng/es16al_21-project/issues/48) |
 | 78961 | 0 | 3 | 1 | 2 | 1 | 1 | 0  | [#30](https://github.com/tecnico-softeng/es16al_21-project/issues/30) [#40](https://github.com/tecnico-softeng/es16al_21-project/issues/40) [#41](https://github.com/tecnico-softeng/es16al_21-project/issues/41)| |
 | 78980 | 5 | 8 | 7 | 3 | 1 | 2 | 0  | |[#26](https://github.com/tecnico-softeng/es16al_21-project/issues/26) [#49](https://github.com/tecnico-softeng/es16al_21-project/issues/49) [#27](https://github.com/tecnico-softeng/es16al_21-project/issues/27) [#34](https://github.com/tecnico-softeng/es16al_21-project/issues/34) [#35](https://github.com/tecnico-softeng/es16al_21-project/issues/35) 
 | 79676 | 3 | 0 | 0 | 0 | 0 | 6 | 2  |[#31](https://github.com/tecnico-softeng/es16al_21-project/issues/31) [#42](https://github.com/tecnico-softeng/es16al_21-project/issues/42) [#43](https://github.com/tecnico-softeng/es16al_21-project/issues/43) | [#23](https://github.com/tecnico-softeng/es16al_21-project/issues/23) [#24](https://github.com/tecnico-softeng/es16al_21-project/issues/24) [#25](https://github.com/tecnico-softeng/es16al_21-project/issues/25)
-In this week the group had a meeting where we divided the services that needed to be done. Also, we all started to make the tests for the services, so later we could test ours implementations of the services.
+In this week the group had a meeting where we divided the services that needed to be done. Also, we all started to make the tests for the services, so later we could test ours implementations of the services. Despite that none of the issues were closed.
 
 ###4th of April to 10th of April
 | Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
