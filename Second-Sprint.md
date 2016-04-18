@@ -64,7 +64,7 @@ Some more work was done on issue [#26](https://github.com/tecnico-softeng/es16al
 ###28th of March to 3th of April
 | Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
 |:----:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:-----:|:----:|
-| 78470 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | |
+| 78470 | 0 | 0 | 1 | 0 | 0 | 1 | 0  |[#46](https://github.com/tecnico-softeng/es16al_21-project/issues/46) |
 | 78839 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | [#38](https://github.com/tecnico-softeng/es16al_21-project/issues/38) [#29](https://github.com/tecnico-softeng/es16al_21-project/issues/29) |
 | 78910 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | [#37](https://github.com/tecnico-softeng/es16al_21-project/issues/37) [#37](https://github.com/tecnico-softeng/es16al_21-project/issues/36https://github.com/tecnico-softeng/es16al_21-project/issues/36) [#33](https://github.com/tecnico-softeng/es16al_21-project/issues/33)| [#48](https://github.com/tecnico-softeng/es16al_21-project/issues/48) |
 | 78961 | 0 | 3 | 1 | 2 | 1 | 1 | 0  | [#30](https://github.com/tecnico-softeng/es16al_21-project/issues/30) [#40](https://github.com/tecnico-softeng/es16al_21-project/issues/40) [#41](https://github.com/tecnico-softeng/es16al_21-project/issues/41)| |
