@@ -75,7 +75,7 @@ In this week the group had a meeting where we divided the services that needed t
 ###4th of April to 10th of April
 | Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
 |:----:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:-----:|:----:|
-| 78470 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | |
+| 78470 | 0 | 0 | 1 | 0 | 0 | 2 | 0  |[#46](https://github.com/tecnico-softeng/es16al_21-project/issues/46) |
 | 78839 | 0 | 0 | 0 | 4 | 2 | 2 | 3  | [#38](https://github.com/tecnico-softeng/es16al_21-project/issues/38) [#39](https://github.com/tecnico-softeng/es16al_21-project/issues/29) |
 | 78910 | 0 | 0 | 0 | 0 | 0 | 0 | 0  | [#37](https://github.com/tecnico-softeng/es16al_21-project/issues/37) [#36](https://github.com/tecnico-softeng/es16al_21-project/issues/36) [#33](https://github.com/tecnico-softeng/es16al_21-project/issues/33)|  |
 | 78961 | 2 | 1 | 0 | 0 | 0 | 2 | 2  | [#30](https://github.com/tecnico-softeng/es16al_21-project/issues/30) [#40](https://github.com/tecnico-softeng/es16al_21-project/issues/40) [#41](https://github.com/tecnico-softeng/es16al_21-project/issues/41)| |
@@ -89,7 +89,7 @@ To achieve this there was also the need to implement an abstract test class [#49
 ###11th of April to 17th of April
 | Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
 |:----:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:-----:|:----:|
-| 78470 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | |
+| 78470 | 2 | 3 | 12 | 4 | 1 | 0 | 0 | |[#28](https://github.com/tecnico-softeng/es16al_21-project/issues/28) [#46](https://github.com/tecnico-softeng/es16al_21-project/issues/46) [#47](https://github.com/tecnico-softeng/es16al_21-project/issues/47)
 | 78839 | 2 | 6 | 9 | 14 | 6 | 0 | 0 | | [#29](https://github.com/tecnico-softeng/es16al_21-project/issues/29) [#38](https://github.com/tecnico-softeng/es16al_21-project/issues/38) [#39](https://github.com/tecnico-softeng/es16al_21-project/issues/39) [#50](https://github.com/tecnico-softeng/es16al_21-project/issues/50) [#53](https://github.com/tecnico-softeng/es16al_21-project/issues/53) [#54](https://github.com/tecnico-softeng/es16al_21-project/issues/54) [#55](https://github.com/tecnico-softeng/es16al_21-project/issues/55) [#57](https://github.com/tecnico-softeng/es16al_21-project/issues/57)
 | 78910 | 0 | 0 | 0 | 0 | 0 | 0 | |[#37](https://github.com/tecnico-softeng/es16al_21-project/issues/37) [#36](https://github.com/tecnico-softeng/es16al_21-project/issues/36) [#33](https://github.com/tecnico-softeng/es16al_21-project/issues/33)|  |
 | 78961 | 3 | 7 | 10 | 5 | 3 | 0 | 0  | | [#30](https://github.com/tecnico-softeng/es16al_21-project/issues/30) [#40](https://github.com/tecnico-softeng/es16al_21-project/issues/40) [#41](https://github.com/tecnico-softeng/es16al_21-project/issues/41) |
