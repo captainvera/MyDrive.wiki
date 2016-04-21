@@ -8,8 +8,38 @@
 * Pedro Ascensão - 78961 ([@rafaascensao](https://github.com/rafaascencao))  
 * Pedro Lopes - 78910 ([@pedroallenrevez](https://github.com/pedroallenrevez))
 
-![Here](https://fenix.tecnico.ulisboa.pt/downloadFile/845043405447750/es16p3en.pdf) you can find the assignment for the second delivery (in [portuguese](https://fenix.tecnico.ulisboa.pt/downloadFile/845043405447749/es16p3.pdf))
+[Here](https://fenix.tecnico.ulisboa.pt/downloadFile/845043405447750/es16p3en.pdf) you can find the assignment for the second delivery (in [portuguese](https://fenix.tecnico.ulisboa.pt/downloadFile/845043405447749/es16p3.pdf))
 
 [![UML diagram](https://github.com/tecnico-softeng/es16al_21-project/blob/master/info/myDrive.png "UML Diagram")](https://github.com/tecnico-softeng/es16al_21-project/blob/master/info/myDrive.png)
 
 ####**Backlog**:
+
+###25th of April to 1st of May
+| Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
+|:----:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:-----:|:----:|
+| 78470 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
+| 78839 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
+| 78910 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
+| 78961 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
+| 78980 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
+| 79676 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
+
+###2nd to 8th of May
+| Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
+|:----:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:-----:|:----:|
+| 78470 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
+| 78839 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
+| 78910 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
+| 78961 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
+| 78980 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
+| 79676 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
+
+###9th to 15th of May
+| Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
+|:----:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:-----:|:----:|
+| 78470 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
+| 78839 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
+| 78910 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
+| 78961 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
+| 78980 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
+| 79676 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
