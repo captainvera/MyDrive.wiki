@@ -96,7 +96,7 @@ To achieve this there was also the need to implement an abstract test class [#49
 | 78980 | 1 | 5 | 13 | 12 | 1 | 0 | 0  | | [#65](https://github.com/tecnico-softeng/es16al_21-project/issues/65) [#56](https://github.com/tecnico-softeng/es16al_21-project/issues/56) [#51](https://github.com/tecnico-softeng/es16al_21-project/issues/51) [#45](https://github.com/tecnico-softeng/es16al_21-project/issues/45) [#44](https://github.com/tecnico-softeng/es16al_21-project/issues/44) [#32](https://github.com/tecnico-softeng/es16al_21-project/issues/32)|
 | 79676 | 3 | 9 | 14 | 9 | 5 | 0 | 0  |  |[#31](https://github.com/tecnico-softeng/es16al_21-project/issues/31) [#42](https://github.com/tecnico-softeng/es16al_21-project/issues/42) [#43](https://github.com/tecnico-softeng/es16al_21-project/issues/43) [#52](https://github.com/tecnico-softeng/es16al_21-project/issues/52) [#64](https://github.com/tecnico-softeng/es16al_21-project/issues/64)
 
-This week was the last week to finish the Second Sprit. We all made a effort to finish everything in time, which lead to work more hours than expected.
+This week was the last week to finish the Second Sprint. We all made a effort to finish everything in time, which lead to work more hours than expected.
 In total we made 82 tests which cover 64% of the domain and 100% of the services. We think that every important method in the package domain is tested, and what isn't tested is not really important to this deliver. 
 ##Analysis
 The analysis is only done after the deliver date
