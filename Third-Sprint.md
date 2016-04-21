@@ -10,7 +10,7 @@
 
 [Here](https://fenix.tecnico.ulisboa.pt/downloadFile/845043405447750/es16p3en.pdf) you can find the assignment for the second delivery (in [portuguese](https://fenix.tecnico.ulisboa.pt/downloadFile/845043405447749/es16p3.pdf))
 
-[![UML diagram](https://github.com/tecnico-softeng/es16al_21-project/blob/master/info/myDrive.png "UML Diagram")](https://github.com/tecnico-softeng/es16al_21-project/blob/master/info/myDrive.png)
+[![UML diagram](https://github.com/tecnico-softeng/es16al_21-project/blob/master/info/myDrive.png "UML Diagram")](https://raw.githubusercontent.com/tecnico-softeng/es16al_21-project/master/info/myDrive.png?token=AQb-DPOc0iKcUS8iYg8rAca8mrZw6FA8ks5XIcj7wA%3D%3D)
 
 ####**Backlog**:
 
