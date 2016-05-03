@@ -7,7 +7,7 @@ The users of the application can interact with each other through shared files.
 ##Project Management
 1. [First Sprint](https://github.com/tecnico-softeng/es16al_21-project/wiki/First-Sprint)
 2. [Second Sprint](https://github.com/tecnico-softeng/es16al_21-project/wiki/Second-Sprint)
-3. [Third Sprint]()
+3. [Third Sprint](https://github.com/tecnico-softeng/es16al_21-project/wiki/Third-Sprint)
 
 ###Contributors:
 <table>
