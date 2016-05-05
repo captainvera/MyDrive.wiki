@@ -17,29 +17,29 @@
 ###25th of April to 1st of May
 | Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
 |:----:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:-----:|:----:|
-| 78470 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
+| 78470 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#73](https://github.com/tecnico-softeng/es16al_21-project/issues/73)| |
 | 78839 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#69](https://github.com/tecnico-softeng/es16al_21-project/issues/69)| [#66](https://github.com/tecnico-softeng/es16al_21-project/issues/66) |
-| 78910 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
+| 78910 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#70](https://github.com/tecnico-softeng/es16al_21-project/issues/70)| |
 | 78961 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#11](https://github.com/tecnico-softeng/es16al_21-project/issues/11) | |
-| 78980 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
-| 79676 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
+| 78980 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#76](https://github.com/tecnico-softeng/es16al_21-project/issues/76)| |
+| 79676 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#78](https://github.com/tecnico-softeng/es16al_21-project/issues/78)| |
 
 ###2nd to 8th of May
 | Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
 |:----:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:-----:|:----:|
-| 78470 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
+| 78470 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#74](https://github.com/tecnico-softeng/es16al_21-project/issues/74)| |
 | 78839 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#68](https://github.com/tecnico-softeng/es16al_21-project/issues/68)| |
-| 78910 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
+| 78910 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#72](https://github.com/tecnico-softeng/es16al_21-project/issues/72)| |
 | 78961 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#67](https://github.com/tecnico-softeng/es16al_21-project/issues/67)| |
-| 78980 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
-| 79676 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
+| 78980 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#77](https://github.com/tecnico-softeng/es16al_21-project/issues/77)| |
+| 79676 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#79](https://github.com/tecnico-softeng/es16al_21-project/issues/79)| |
 
 ###9th to 15th of May
 | Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
 |:----:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:-----:|:----:|
-| 78470 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
-| 78839 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
-| 78910 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
+| 78470 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#75](https://github.com/tecnico-softeng/es16al_21-project/issues/75)| |
+| 78839 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#79](https://github.com/tecnico-softeng/es16al_21-project/issues/79)| |
+| 78910 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#73](https://github.com/tecnico-softeng/es16al_21-project/issues/73)| |
 | 78961 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
 | 78980 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
 | 79676 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
