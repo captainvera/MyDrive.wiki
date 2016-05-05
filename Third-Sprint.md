@@ -31,7 +31,7 @@
 | 78470 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#74](https://github.com/tecnico-softeng/es16al_21-project/issues/74)| |
 | 78839 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#68](https://github.com/tecnico-softeng/es16al_21-project/issues/68)| |
 | 78910 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#72](https://github.com/tecnico-softeng/es16al_21-project/issues/72)| |
-| 78961 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#67](https://github.com/tecnico-softeng/es16al_21-project/issues/67)| |
+| 78961 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | [#80](https://github.com/tecnico-softeng/es16al_21-project/issues/80) [#81](https://github.com/tecnico-softeng/es16al_21-project/issues/81) |
 | 78980 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#77](https://github.com/tecnico-softeng/es16al_21-project/issues/77)| |
 | 79676 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#79](https://github.com/tecnico-softeng/es16al_21-project/issues/79)| |
 
