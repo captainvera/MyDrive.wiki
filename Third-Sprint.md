@@ -24,6 +24,7 @@
 | 78980 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#76](https://github.com/tecnico-softeng/es16al_21-project/issues/76)| |
 | 79676 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#78](https://github.com/tecnico-softeng/es16al_21-project/issues/78)| |
 
+
 ###2nd to 8th of May
 | Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
 |:----:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:-----:|:----:|
