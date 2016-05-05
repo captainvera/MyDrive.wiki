@@ -18,7 +18,7 @@
 | Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
 |:----:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:-----:|:----:|
 | 78470 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#73](https://github.com/tecnico-softeng/es16al_21-project/issues/73)| |
-| 78839 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#69](https://github.com/tecnico-softeng/es16al_21-project/issues/69)| [#66](https://github.com/tecnico-softeng/es16al_21-project/issues/66) |
+| 78839 | 0 | 1 | 0 | 2 | 1 | 0 | 0 | [#69](https://github.com/tecnico-softeng/es16al_21-project/issues/69)| [#66](https://github.com/tecnico-softeng/es16al_21-project/issues/66) |
 | 78910 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#70](https://github.com/tecnico-softeng/es16al_21-project/issues/70)| |
 | 78961 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#11](https://github.com/tecnico-softeng/es16al_21-project/issues/11) | |
 | 78980 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#76](https://github.com/tecnico-softeng/es16al_21-project/issues/76)| |
