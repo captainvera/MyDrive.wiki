@@ -14,7 +14,27 @@
 
 ####**Backlog**:
 
-**Presentation Layer**:
+**Presentation Layer:**
+* Login (login username [password])
+* Change Working Directory (cwd [path])
+* List (ls [path])
+* Execute (do path [args]) 
+* Write (update path text)
+* Environment (env [name [value]])
+* Key (token [username])
+
+**Services Layer:**
+* Add a variable
+* Execute a file
+
+**Business rules:**
+* User guest (nobody, Guest, no password, rxwdr-x-)
+* Root user login timeout is 10 minutes
+* Each user now has a list of associations between a file extension (string) and an applica-
+tion file
+* When executing a file of a type other than an application, the its extension is used
+to determine the application file to use, passing this file as argument to the application
+* Password must have at least 8 characters in length.
 
 ###25th of April to 1st of May
 | Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
