@@ -12,7 +12,9 @@
 
 [![UML diagram](https://github.com/tecnico-softeng/es16al_21-project/blob/master/info/myDrive.png "UML Diagram")](https://raw.githubusercontent.com/tecnico-softeng/es16al_21-project/master/info/myDrive.png?token=AQb-DPOc0iKcUS8iYg8rAca8mrZw6FA8ks5XIcj7wA%3D%3D)
 
-####**Backlog**: TO DO
+####**Backlog**:
+
+**Presentation Layer**:
 
 ###25th of April to 1st of May
 | Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
