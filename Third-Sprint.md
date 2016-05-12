@@ -30,7 +30,7 @@
 |:----:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:-----:|:----:|
 | 78470 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#74](https://github.com/tecnico-softeng/es16al_21-project/issues/74)| |
 | 78839 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#68](https://github.com/tecnico-softeng/es16al_21-project/issues/68)| |
-| 78910 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#72](https://github.com/tecnico-softeng/es16al_21-project/issues/72)| |
+| 78910 | 0 | 2 | 5 | 3 | 5 | 0 | 4 | [#72](https://github.com/tecnico-softeng/es16al_21-project/issues/72)| |
 | 78961 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | [#80](https://github.com/tecnico-softeng/es16al_21-project/issues/80) [#81](https://github.com/tecnico-softeng/es16al_21-project/issues/81) |
 | 78980 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#77](https://github.com/tecnico-softeng/es16al_21-project/issues/77)| |
 | 79676 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#79](https://github.com/tecnico-softeng/es16al_21-project/issues/79)| |
@@ -40,7 +40,7 @@
 |:----:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:-----:|:----:|
 | 78470 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#75](https://github.com/tecnico-softeng/es16al_21-project/issues/75)| |
 | 78839 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#79](https://github.com/tecnico-softeng/es16al_21-project/issues/79)| |
-| 78910 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#73](https://github.com/tecnico-softeng/es16al_21-project/issues/73)| |
+| 78910 | 4 | 2 | 2 | 0 | 0 | 0 | 0 | [#82] [#11] [#68] [#73](https://github.com/tecnico-softeng/es16al_21-project/issues/73)| [#68] (https://github.com/tecnico-softeng/es16al_21-project/issues/68) [#82](https://github.com/tecnico-softeng/es16al_21-project/issues/82) [#11](https://github.com/tecnico-softeng/es16al_21-project/issues/11)|
 | 78961 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#71](https://github.com/tecnico-softeng/es16al_21-project/issues/71)| |
 | 78980 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
 | 79676 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
