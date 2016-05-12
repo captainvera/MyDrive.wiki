@@ -24,6 +24,8 @@
 | 78980 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#76](https://github.com/tecnico-softeng/es16al_21-project/issues/76)| |
 | 79676 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#78](https://github.com/tecnico-softeng/es16al_21-project/issues/78)| |
 
+78961 @rafaascensao : In this week I had to fix the XML import and export that wasn't working due to the refactorization done in the second sprint. These were easy tasks, and I was able to finish in time. 
+
 
 ###2nd to 8th of May
 | Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
@@ -34,6 +36,8 @@
 | 78961 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | [#93](https://github.com/tecnico-softeng/es16al_21-project/issues/93) [#92](https://github.com/tecnico-softeng/es16al_21-project/issues/92) [#91](https://github.com/tecnico-softeng/es16al_21-project/issues/91)|
 | 78980 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#77](https://github.com/tecnico-softeng/es16al_21-project/issues/77)| |
 | 79676 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#79](https://github.com/tecnico-softeng/es16al_21-project/issues/79)| |
+
+78961 @rafaascensao : In this week it was agreed that I should start the presentation layer, so I did the command, shell, myDriveShell, Login and Sys classes. However, I wasn't able to finish the Login class and the student @jorge-pessoa finished it.
 
 ###9th to 15th of May
 | Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
