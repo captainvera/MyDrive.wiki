@@ -60,6 +60,7 @@ to determine the application file to use, passing this file as argument to the a
 | 79676 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#79](https://github.com/tecnico-softeng/es16al_21-project/issues/79)| |
 
 78961 @rafaascensao : In this week it was agreed that I should start the presentation layer, so I did the command, shell, myDriveShell, Login and Sys classes. However, I wasn't able to finish the Login class and the student @jorge-pessoa finished it.
+78839 @jorge-pessoa : I took responsability for the presentation layer. Issue #83 was unnecessary and was soon dropped after starting development. Most of presentation layer was achieved this week but only finished next week resulting in the diferecens between expected/achieved results
 
 ###9th to 15th of May
 | Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
