@@ -67,7 +67,7 @@ to determine the application file to use, passing this file as argument to the a
 |:----:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:-----:|:----:|
 | 78470 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#75](https://github.com/tecnico-softeng/es16al_21-project/issues/75)| |
 | 78839 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | |[#79](https://github.com/tecnico-softeng/es16al_21-project/issues/79) [#85](https://github.com/tecnico-softeng/es16al_21-project/issues/85) [#86](https://github.com/tecnico-softeng/es16al_21-project/issues/86) [#87](https://github.com/tecnico-softeng/es16al_21-project/issues/88)|
-| 78910 | 4 | 2 | 2 | 0 | 0 | 0 | 0 | [#82] [#11] [#68] [#73](https://github.com/tecnico-softeng/es16al_21-project/issues/73)| [#68] (https://github.com/tecnico-softeng/es16al_21-project/issues/68) [#82](https://github.com/tecnico-softeng/es16al_21-project/issues/82) [#11](https://github.com/tecnico-softeng/es16al_21-project/issues/11)|
+| 78910 | 4 | 2 | 2 | 0 | 0 | 0 | 0 | |[#73](https://github.com/tecnico-softeng/es16al_21-project/issues/73) [#68] (https://github.com/tecnico-softeng/es16al_21-project/issues/68) [#82](https://github.com/tecnico-softeng/es16al_21-project/issues/82) [#11](https://github.com/tecnico-softeng/es16al_21-project/issues/11)|
 | 78961 | 1 | 3 | 3 | 4 | 4 | 0 | 0 | | [#94](https://github.com/tecnico-softeng/es16al_21-project/issues/94) [#95](https://github.com/tecnico-softeng/es16al_21-project/issues/95) [#96](https://github.com/tecnico-softeng/es16al_21-project/issues/96) |
 | 78980 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
 | 79676 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
