@@ -19,7 +19,7 @@ The users of the application can interact with each other through shared files.
   <tr>
     <td>Miguel Vera - 78980<br><a href="https://github.com/captainvera"><img width="150" src="https://avatars1.githubusercontent.com/u/5597178?v=3&s=400"></a></td>
     <td>Pedro Ascensão - 78961<br><a href="https://github.com/rafaascensao"><img width="150" src="https://avatars0.githubusercontent.com/u/17235468?v=3&s=460"></a></td>
-    <td>Pedro Lopes - 79676<br><a href="https://github.com/pedroallenrevez"><img width="150" src="https://avatars1.githubusercontent.com/u/15174747?v=3&s=400"></a></td>
+    <td>Pedro Lopes - 78910<br><a href="https://github.com/pedroallenrevez"><img width="150" src="https://avatars1.githubusercontent.com/u/15174747?v=3&s=400"></a></td>
   </tr>
 </table>
 
