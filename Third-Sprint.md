@@ -53,7 +53,7 @@ to determine the application file to use, passing this file as argument to the a
 | Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
 |:----:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:-----:|:----:|
 | 78470 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#74](https://github.com/tecnico-softeng/es16al_21-project/issues/74)| |
-| 78839 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#74](https://github.com/tecnico-softeng/es16al_21-project/issues/74)|[#73](https://github.com/tecnico-softeng/es16al_21-project/issues/73)|
+| 78839 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#74](https://github.com/tecnico-softeng/es16al_21-project/issues/74)[#83](https://github.com/tecnico-softeng/es16al_21-project/issues/83)[#84](https://github.com/tecnico-softeng/es16al_21-project/issues/84)[#89](https://github.com/tecnico-softeng/es16al_21-project/issues/74)|[#89](https://github.com/tecnico-softeng/es16al_21-project/issues/73)|
 | 78910 | 0 | 2 | 5 | 3 | 5 | 0 | 4 | [#72](https://github.com/tecnico-softeng/es16al_21-project/issues/72)| |
 | 78961 | 0 | 2 | 2 | 3 | 1 | 3 | 0 | | [#93](https://github.com/tecnico-softeng/es16al_21-project/issues/93) [#92](https://github.com/tecnico-softeng/es16al_21-project/issues/92) [#91](https://github.com/tecnico-softeng/es16al_21-project/issues/91)|
 | 78980 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#77](https://github.com/tecnico-softeng/es16al_21-project/issues/77)| |
