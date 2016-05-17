@@ -66,10 +66,11 @@ to determine the application file to use, passing this file as argument to the a
 | Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
 |:----:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:-----:|:----:|
 | 78470 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#75](https://github.com/tecnico-softeng/es16al_21-project/issues/75)| |
-| 78839 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#79](https://github.com/tecnico-softeng/es16al_21-project/issues/79)| |
+| 78839 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | |[#79](https://github.com/tecnico-softeng/es16al_21-project/issues/79) [#85](https://github.com/tecnico-softeng/es16al_21-project/issues/85) [#86](https://github.com/tecnico-softeng/es16al_21-project/issues/86) [#87](https://github.com/tecnico-softeng/es16al_21-project/issues/88)|
 | 78910 | 4 | 2 | 2 | 0 | 0 | 0 | 0 | [#82] [#11] [#68] [#73](https://github.com/tecnico-softeng/es16al_21-project/issues/73)| [#68] (https://github.com/tecnico-softeng/es16al_21-project/issues/68) [#82](https://github.com/tecnico-softeng/es16al_21-project/issues/82) [#11](https://github.com/tecnico-softeng/es16al_21-project/issues/11)|
 | 78961 | 1 | 3 | 3 | 4 | 4 | 0 | 0 | | [#94](https://github.com/tecnico-softeng/es16al_21-project/issues/94) [#95](https://github.com/tecnico-softeng/es16al_21-project/issues/95) [#96](https://github.com/tecnico-softeng/es16al_21-project/issues/96) |
 | 78980 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
 | 79676 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
 
 78961 @rafaascensao: This was the last week of the project. This week was dedicated to fix bugs. Besides that, I did a Import XML service because we didn't want the domain layer talking directly with presentation layer.
+78839 @jorge-pessoa: Execute file service and tests were delegated to 78910 with me only taking part in finishing the necessary tests. Presentation layer was finished with the expected results
