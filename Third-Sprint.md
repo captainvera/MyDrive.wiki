@@ -43,13 +43,14 @@ to determine the application file to use, passing this file as argument to the a
 | 78839 | 0 | 1 | 0 | 2 | 1 | 0 | 0 | [#73](https://github.com/tecnico-softeng/es16al_21-project/issues/73) [#74](https://github.com/tecnico-softeng/es16al_21-project/issues/74) | |
 | 78910 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#70](https://github.com/tecnico-softeng/es16al_21-project/issues/70)| |
 | 78961 | 0 | 2 | 0 | 2 | 1 | 0 | 0 | | [#80](https://github.com/tecnico-softeng/es16al_21-project/issues/80) [#81](https://github.com/tecnico-softeng/es16al_21-project/issues/81) |
-| 78980 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#76](https://github.com/tecnico-softeng/es16al_21-project/issues/76)| |
+| 78980 | 0 | 0 | 1 | 0 | 1 | 0 | 0 | [#76](https://github.com/tecnico-softeng/es16al_21-project/issues/76)| |
 | 79676 | 0 | 0 | 2 | 0 | 1 | 1 | 0 | | |
 
 78961 @rafaascensao : In this week I had to fix the XML import and export that wasn't working due to the refactorization done in the second sprint. These were easy tasks, and I was able to finish in time. 
 
 79676 @ags-rnd : In the week I didn't have specific issues to work on, I mostly cleaned up the code to ease the management for the next assignement.
 
+78980 @captainvera : Couldn't work much on the project due to personal reasons, shifted [#76](https://github.com/tecnico-softeng/es16al_21-project/issues/76) to @jcvicente
 ###2nd to 8th of May
 | Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
 |:----:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:-----:|:----:|
