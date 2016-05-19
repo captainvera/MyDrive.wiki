@@ -54,10 +54,10 @@ to determine the application file to use, passing this file as argument to the a
 | Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
 |:----:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:-----:|:----:|
 | 78470 | 0 | 1 | 2 | 1 | 2 | 2 | 0 | [#76](https://github.com/tecnico-softeng/es16al_21-project/issues/76) [#78](https://github.com/tecnico-softeng/es16al_21-project/issues/78)| |
-| 78839 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#74](https://github.com/tecnico-softeng/es16al_21-project/issues/74) [#83](https://github.com/tecnico-softeng/es16al_21-project/issues/83) [#89](https://github.com/tecnico-softeng/es16al_21-project/issues/74)|[#84](https://github.com/tecnico-softeng/es16al_21-project/issues/84) [#89](https://github.com/tecnico-softeng/es16al_21-project/issues/89)|
+| 78839 | 0 | 0 | 2 | 4 | 3 | 5 | 3 | [#74](https://github.com/tecnico-softeng/es16al_21-project/issues/74) [#83](https://github.com/tecnico-softeng/es16al_21-project/issues/83) [#89](https://github.com/tecnico-softeng/es16al_21-project/issues/74)|[#84](https://github.com/tecnico-softeng/es16al_21-project/issues/84) [#89](https://github.com/tecnico-softeng/es16al_21-project/issues/89)|
 | 78910 | 0 | 2 | 5 | 3 | 5 | 0 | 4 | [#11](https://github.com/tecnico-softeng/es16al_21-project/issues/11)| |
 | 78961 | 0 | 2 | 2 | 3 | 1 | 3 | 0 | | [#93](https://github.com/tecnico-softeng/es16al_21-project/issues/93) [#92](https://github.com/tecnico-softeng/es16al_21-project/issues/92) [#91](https://github.com/tecnico-softeng/es16al_21-project/issues/91)|
-| 78980 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | [#77](https://github.com/tecnico-softeng/es16al_21-project/issues/77)| |
+| 78980 | 2 | 0 | 1 | 0 | 6 | 2 | 4 | [#77](https://github.com/tecnico-softeng/es16al_21-project/issues/77)| |
 | 79676 | 2 | 2 | 3 | 1 | 2 | 5 | 0 | [#66](https://github.com/tecnico-softeng/es16al_21-project/issues/67) [#69](https://github.com/tecnico-softeng/es16al_21-project/issues/69) [#67](https://github.com/tecnico-softeng/es16al_21-project/issues/67) [#79](https://github.com/tecnico-softeng/es16al_21-project/issues/79) [#90](https://github.com/tecnico-softeng/es16al_21-project/issues/90) | [#66](https://github.com/tecnico-softeng/es16al_21-project/issues/67) [#69](https://github.com/tecnico-softeng/es16al_21-project/issues/69) [#67](https://github.com/tecnico-softeng/es16al_21-project/issues/67) [#79](https://github.com/tecnico-softeng/es16al_21-project/issues/79) [#90](https://github.com/tecnico-softeng/es16al_21-project/issues/90) |
 
 78961 @rafaascensao : In this week it was agreed that I should start the presentation layer, so I did the command, shell, myDriveShell, Login and Sys classes. However, I wasn't able to finish the Login class and the student @jorge-pessoa finished it.  
@@ -66,16 +66,20 @@ to determine the application file to use, passing this file as argument to the a
 
 79676 @ags-rnd: Finished up the cleaning up work, business rules guest user functionality and token management for the business rules added.
 
+78980 @captainvera: Started and almost finished work on Environment Variables tests and service code. Added DTO's.
+
 ###9th to 15th of May
 | Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
 |:----:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:-----:|:----:|
 | 78470 | 1 | 1 | 2 | 5 | 2 | 0 | 0 | |[#76](https://github.com/tecnico-softeng/es16al_21-project/issues/76) [#78](https://github.com/tecnico-softeng/es16al_21-project/issues/78) |
-| 78839 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | |[#79](https://github.com/tecnico-softeng/es16al_21-project/issues/79) [#85](https://github.com/tecnico-softeng/es16al_21-project/issues/85) [#86](https://github.com/tecnico-softeng/es16al_21-project/issues/86) [#87](https://github.com/tecnico-softeng/es16al_21-project/issues/88)|
+| 78839 | 0 | 3 | 2 | 1 | 4 | 2 | 1 | |[#79](https://github.com/tecnico-softeng/es16al_21-project/issues/79) [#85](https://github.com/tecnico-softeng/es16al_21-project/issues/85) [#86](https://github.com/tecnico-softeng/es16al_21-project/issues/86) [#87](https://github.com/tecnico-softeng/es16al_21-project/issues/88)|
 | 78910 | 4 | 2 | 2 | 0 | 0 | 0 | 0 | |[#73](https://github.com/tecnico-softeng/es16al_21-project/issues/73) [#68] (https://github.com/tecnico-softeng/es16al_21-project/issues/68) [#82](https://github.com/tecnico-softeng/es16al_21-project/issues/82) [#11](https://github.com/tecnico-softeng/es16al_21-project/issues/11)|
 | 78961 | 1 | 3 | 3 | 4 | 4 | 0 | 0 | | [#94](https://github.com/tecnico-softeng/es16al_21-project/issues/94) [#95](https://github.com/tecnico-softeng/es16al_21-project/issues/95) [#96](https://github.com/tecnico-softeng/es16al_21-project/issues/96) |
-| 78980 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
+| 78980 | 4 | 1 | 0 | 6 | 2 | 0 | 0 | | |
 | 79676 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | | |
 
 78961 @rafaascensao: This was the last week of the project. This week was dedicated to fix bugs. Besides that, I did a Import XML service because we didn't want the domain layer talking directly with presentation layer.
 
 78839 @jorge-pessoa: Execute file service and tests were delegated to 78910 with me only taking part in finishing the necessary tests. Presentation layer was finished with the expected results.
+
+78980 @captainvera: Did the Logout service, Quit command, Integration Tests and helped fix the remainder of bugs.
