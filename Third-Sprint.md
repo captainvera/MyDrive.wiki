@@ -50,7 +50,7 @@ to determine the application file to use, passing this file as argument to the a
 
 79676 @ags-rnd : In the week I didn't have specific issues to work on, I mostly cleaned up the code to ease the management for the next assignement.
 
-78980 @captainvera : Couldn't work much on the project due to personal reasons, shifted [#76](https://github.com/tecnico-softeng/es16al_21-project/issues/76) to @jcvicente
+78980 @captainvera : Couldn't work much on the project due to personal reasons, shifted [#76](https://github.com/tecnico-softeng/es16al_21-project/issues/76) to [@jcvicente](https://github.com/jcvicente).
 ###2nd to 8th of May
 | Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
 |:----:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:-----:|:----:|
