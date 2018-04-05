@@ -1,4 +1,4 @@
-##First Sprint
+## First Sprint
 
 **Members**:
 * João Vicente - 78470 ([@jcvicente](https://github.com/jcvicente))  
@@ -22,9 +22,9 @@
 - [x] 6. [Exceptions](https://github.com/tecnico-softeng/es16al_21-project/issues/4)
 - [x] 7. [DML Especification](https://github.com/tecnico-softeng/es16al_21-project/issues/1)
 
-##Work Hours
+## Work Hours
 
-###7th to 13th of March
+### 7th to 13th of March
 
 | Days | Mon | Tue | Wed | Thu | Fri | Sat | Sun | To Do | Done |
 |:----:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:-----:|:----:|
@@ -35,7 +35,7 @@
 | 78980 | 0 | 0 | 0 | 1 | 1 | 4 | 15 | | [#17](https://github.com/tecnico-softeng/es16al_21-project/issues/17) [#18](https://github.com/tecnico-softeng/es16al_21-project/issues/18) |
 | 79676 | 0 | 0 | 0 | 0 | 0 | 7 | 16 | |[#4](https://github.com/tecnico-softeng/es16al_21-project/issues/4) [#8](https://github.com/tecnico-softeng/es16al_21-project/issues/8) [#12](https://github.com/tecnico-softeng/es16al_21-project/issues/12) [#14](https://github.com/tecnico-softeng/es16al_21-project/issues/14) [#16](https://github.com/tecnico-softeng/es16al_21-project/issues/16)|  
 
-##Analysis
+## Analysis
 
 1. The student 78980 (Miguel Vera) couldn't do any work in this week. He was in Munich participating in the Athenas.
 2. The first sprint was almost completely implemented. The implementation was missing some business rules:
