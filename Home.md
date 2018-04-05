@@ -1,15 +1,15 @@
-##Welcome to the myDrive wiki!  
+## Welcome to the myDrive wiki!  
 The application MYDRIVE will maintain and manage a transactional file system, which relies on [FénixFramework](https://github.com/fenix-framework/) to do so. The system allows the creation and manipulation of various types of files: text, applications and links.
 The users of the application can interact with each other through shared files.
 
 [UML class diagram](https://github.com/tecnico-softeng/es16al_21-project/blob/master/info/myDrive.png) of the application domain.
 
-##Project Management
+## Project Management
 1. [First Sprint](https://github.com/tecnico-softeng/es16al_21-project/wiki/First-Sprint)
 2. [Second Sprint](https://github.com/tecnico-softeng/es16al_21-project/wiki/Second-Sprint)
 3. [Third Sprint](https://github.com/tecnico-softeng/es16al_21-project/wiki/Third-Sprint)
 
-###Contributors:
+### Contributors:
 <table>
   <tr>
     <td>João Vicente - 78470<br><a href="https://github.com/jcvicente"><img width="150" src="https://avatars3.githubusercontent.com/u/14838528?v=3&s=400"></a></td>
@@ -23,5 +23,5 @@ The users of the application can interact with each other through shared files.
   </tr>
 </table>
 
-##Work Hours
+## Work Hours
 In each sprint page it's possible to see the hours worked by each member of the group.
